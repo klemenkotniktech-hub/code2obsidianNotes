@@ -133,4 +133,5 @@ python converter.py
 - If the template is not formatted correctly, the generated notes may not render as expected.
 
 ## Development process
+
 This project was developed with AI-assisted coding. I used AI tools to speed up implementation, but reviewed, tested, modified, and debugged the code myself.
